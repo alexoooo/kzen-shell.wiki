@@ -12,3 +12,5 @@
 # v0.1.1
 
 ![browser-automation-0 1 1](https://user-images.githubusercontent.com/4985552/45267733-8067e800-b440-11e8-9d6f-2ce1cbb83b61.png)
+
+![image](https://user-images.githubusercontent.com/4985552/47625925-b0597080-dafe-11e8-875e-a5cde04cbe67.png)
