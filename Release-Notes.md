@@ -1,5 +1,25 @@
 # Next
-- Automatic action names [IN PROGRESS]
+- TBD
+
+# 0.3.0
+Shell
+- Windows support
+- Logo
+- Loading indicator
+- Button to open in browser
+- Centre on screen
+
+Launcher
+- Window support
+- Header with logo
+- Run project loading indicator
+- Improved error handling
+
+Project
+- Action creation toolbar
+- Automatic action name management
+- Action UI streamline
+- Execution model to server
 
 
 # 0.2.0
