@@ -1,7 +1,7 @@
 # Next
 - TBD
 
-# 0.3.0
+# 0.3.2
 Shell
 - Windows support
 - Logo
@@ -20,6 +20,11 @@ Project
 - Automatic action name management
 - Action UI streamline
 - Execution model to server
+- Disable Chrome's useAutomationExtension, which is not allowed in some corporate PCs
+
+Common
+- Accept self-signed certificate, useful for corporate networks
+- Log file
 
 
 # 0.2.0
