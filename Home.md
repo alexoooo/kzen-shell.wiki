@@ -8,6 +8,6 @@ Kzen lets you run a flowchart to execute an automated sequence of steps.
 
 Anybody (not just programmers) are able to:
 - automate browser interaction with web pages, such as checking Gmail
-- others planned: such as Excel automation, game development, and more
+- others planned: Excel automation, game development, and more
 
-The technical term is end-used meta-programming.
+The technical term is [end-user development](https://en.wikipedia.org/wiki/End-user_development).
