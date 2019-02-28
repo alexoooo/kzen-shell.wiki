@@ -1,3 +1,19 @@
+# v0.4.0
+
+![image](https://user-images.githubusercontent.com/4985552/53575610-e6a40c80-3b3f-11e9-86ad-09334117557e.png)
+
+![image](https://user-images.githubusercontent.com/4985552/53575658-01768100-3b40-11e9-93e1-4da5192c43d0.png)
+
+![image](https://user-images.githubusercontent.com/4985552/53575835-7053da00-3b40-11e9-92ab-34a173b80cc8.png)
+
+![image](https://user-images.githubusercontent.com/4985552/53575959-a8f3b380-3b40-11e9-8507-cf4604c37c80.png)
+
+![image](https://user-images.githubusercontent.com/4985552/53576268-4949d800-3b41-11e9-87b3-5f7ac82a53a3.png)
+
+
+***
+
+
 # v0.3.2
 
 ![image](https://user-images.githubusercontent.com/4985552/50252753-fcfe5100-03b5-11e9-868e-f4dea869f5a2.png)
