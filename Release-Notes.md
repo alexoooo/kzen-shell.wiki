@@ -1,4 +1,7 @@
 # Next
+TBD
+
+# 0.4.0
 Shell
 - Added some notes to initial UI
 - Improved error handling
