@@ -1,5 +1,25 @@
 # Next
-- TBD
+Shell
+- Added some notes to initial UI
+- Improved error handling
+- Added support for Gradle wrapper without JAVA_HOME
+
+Launcher
+- Separate project creation screen
+- Default project name with timestamp
+- Improved error messages
+- Button icons
+- Fixed project type selection dropdown clipping
+- Project type title and description
+
+Project
+- Improved action colour scheme
+- Run action by clicking on title, or edit with pencil icon
+- Floating action button (FAB) for run/pause/reset controls
+- Take screenshot after browser action
+- Chrome extensions support
+- Loading indicator
+
 
 # 0.3.2
 Shell
