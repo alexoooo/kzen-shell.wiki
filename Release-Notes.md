@@ -1,6 +1,23 @@
 # Next
 TBD
 
+# 0.5.0
+Shell
+- New logo
+
+Launcher
+- Navigation with tabs
+- Icons in New Project page
+- Info icon for Name in Create New section
+
+Project
+- Sidebar with file tree
+- Script and Query file types
+- Dynamic toolbar with tabs
+- Hover options menu
+- Improved colour scheme
+
+
 # 0.4.0
 Shell
 - Added some notes to initial UI
@@ -26,15 +43,14 @@ Project
 
 # 0.3.2
 Shell
-- Windows support
 - Logo
+- Windows support
 - Loading indicator
 - Button to open in browser
 - Centre on screen
 
 Launcher
 - Window support
-- Header with logo
 - Run project loading indicator
 - Improved error handling
 
