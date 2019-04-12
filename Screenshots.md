@@ -1,3 +1,11 @@
+# v0.5.0
+![image](https://user-images.githubusercontent.com/4985552/56004858-7a1e4080-5c9b-11e9-94f5-130674cc9b4f.png)
+
+![image](https://user-images.githubusercontent.com/4985552/56004892-9d48f000-5c9b-11e9-9e33-ae8b90fcb83b.png)
+
+![image](https://user-images.githubusercontent.com/4985552/56004939-dda86e00-5c9b-11e9-9b4c-7fc41d0d8cb1.png)
+
+
 # v0.4.0
 
 ![image](https://user-images.githubusercontent.com/4985552/53575610-e6a40c80-3b3f-11e9-86ad-09334117557e.png)
