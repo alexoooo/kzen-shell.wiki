@@ -1,6 +1,16 @@
 # Next
 TBD
 
+
+# 0.6.0
+Shell
+- Logo in window icon
+- System tray icon with "hide when minimized"
+
+Project
+- Simple dataflow with source / filter / sink
+
+
 # 0.5.0
 Shell
 - New logo
