@@ -2,13 +2,24 @@
 TBD
 
 
+# 0.7.1
+Project
+- Fizz Buzz works in the dataflow graph document: https://en.wikipedia.org/wiki/Fizz_buzz#Programming
+- Pipes to connect data flow processors
+- Multiple input support for merging incoming data
+- New flows: display messages, append text, select last, replace with text
+
+
 # 0.6.0
 Shell
 - Logo in window icon
 - System tray icon with "hide when minimized"
 
 Project
-- Simple dataflow with source / filter / sink
+- Simple dataflow graph with:
+  - Number range source
+  - Divisibility filter
+  - Message count
 
 
 # 0.5.0
