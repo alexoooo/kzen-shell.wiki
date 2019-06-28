@@ -71,7 +71,7 @@ Shell
 - Centre on screen
 
 Launcher
-- Window support
+- Windows support
 - Run project loading indicator
 - Improved error handling
 
