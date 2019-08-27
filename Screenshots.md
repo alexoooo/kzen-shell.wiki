@@ -1,3 +1,8 @@
+# v0.8.0
+
+![image](https://user-images.githubusercontent.com/4985552/63738583-339b3e00-c858-11e9-9418-e38b6e92d753.png)
+
+
 # v0.7.1
 
 ![image](https://user-images.githubusercontent.com/4985552/59649065-2d4d5f00-914f-11e9-941c-2b03643748ec.png)
