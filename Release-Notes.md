@@ -1,6 +1,27 @@
 # Next
 TBD
 
+# 0.10.0
+Project
+- Take screenshot
+- Crop image
+- Save / list / delete image crops
+
+Shell
+- Post request proxy
+
+Lib
+- Directory-based documents with binary resource
+
+# 0.9.0
+Project
+- Script "If" statement with conditionally executed sub-branches
+- Script steps: Literal number / Divisibility check / Logical AND / Previous value
+
+# 0.8.0
+Project
+- Graph UI with full state visualization, including in-flight message flow
+- Script "If" statement, with ability to select one of two values based on a "True or false" value
 
 # 0.7.1
 Project
