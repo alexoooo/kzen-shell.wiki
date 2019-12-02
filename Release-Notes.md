@@ -1,6 +1,16 @@
 # Next
 TBD
 
+# 0.11.0
+Project
+- Browser action target type selection
+- Support for visually identifying locations in a webpage
+
+Lib
+- Performance improvement via notation caching
+- Metadata reference inheritance
+- Document rename refactoring adjusts top-level object references
+
 # 0.10.0
 Project
 - Take screenshot
