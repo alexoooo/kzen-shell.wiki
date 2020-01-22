@@ -1,6 +1,17 @@
 # Next
 TBD
 
+# 0.12.0
+
+Project
+- Added Number Range
+- Added Mapping for list iteration
+- Improved UI for 'If' branches
+
+Lib
+- Running and refactoring in the presence of errors
+
+
 # 0.11.0
 Project
 - Browser action target type selection
