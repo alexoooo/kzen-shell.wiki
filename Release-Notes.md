@@ -1,6 +1,18 @@
 # Next
 TBD
 
+
+# 0.13.0
+Project
+- Invoke Script, with stack frame
+
+Technical
+- Upgrade to JDK 14 and Kotlin 1.3.72
+- Upgrade to Gradle 6.3 with Kotlin DSL
+- Switch to multiplatform project, without Yarn package.json
+- Use code generation for multiplatform reflection, allows for Dead Code Elimination (DCE) in JavaScript
+
+
 # 0.12.0
 
 Project
