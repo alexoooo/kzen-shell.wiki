@@ -1,7 +1,5 @@
 # v0.14.1
 
-![image](https://user-images.githubusercontent.com/4985552/82467522-bd96d100-9a8f-11ea-8bdf-882de0671cf2.png)
-
 
 # v0.12.0
 
