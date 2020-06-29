@@ -1,6 +1,17 @@
 # Next
 TBD
 
+# 0.15.0
+Project
+- Incremental view of column index summary
+- Real-time filtering and indexing progress with ability to cancel
+
+# 0.14.1
+Project
+- Data Filter document
+- Directory scan
+- Column value summary
+- Data filtering
 
 # 0.13.0
 Project
