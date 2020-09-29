@@ -1,10 +1,19 @@
 # Next
 TBD
 
+# 0.16.0
+Project
+- Data processing UI with flow metaphor
+- Text area for editing filter values
+- Filter type: Require vs Exclude
+- Filtering support for numeric and free-form text columns
+
+
 # 0.15.0
 Project
 - Incremental view of column index summary
 - Real-time filtering and indexing progress with ability to cancel
+
 
 # 0.14.1
 Project
@@ -12,6 +21,7 @@ Project
 - Directory scan
 - Column value summary
 - Data filtering
+
 
 # 0.13.0
 Project
