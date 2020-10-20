@@ -1,6 +1,14 @@
 # Next
 TBD
 
+
+# 0.17.0
+Project
+- Pivot table: rows values ui
+- Pivot table rows: unlimited number of (stored externally on hard disk, not in-memory)
+- Pivot table values: sum/min/max/count/average with high precision (double-double)
+
+
 # 0.16.0
 Project
 - Data processing UI with flow metaphor
