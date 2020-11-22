@@ -2,6 +2,13 @@
 TBD
 
 
+# 0.18.0
+Project
+- Real-time Report preview (pivot and filter)
+- Save-as for Report outputs
+- Pivot bugfix
+
+
 # 0.17.0
 Project
 - Pivot table: rows values ui
