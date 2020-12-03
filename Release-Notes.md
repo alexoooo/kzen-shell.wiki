@@ -1,7 +1,7 @@
 # Next
 TBD
 
-# 0.19.0
+# 0.19.0 - *Minimum viable product* Report usability and performance
 In this release, Reports are viable for use, with filtering and pivoting functionality for unlimited amounts of data.
 
 Project
