@@ -1,6 +1,6 @@
 # v0.19.0
 
-![image](https://user-images.githubusercontent.com/4985552/101038868-b32eb700-3549-11eb-9135-3d536bca94c6.png)
+![image](https://user-images.githubusercontent.com/4985552/101042597-5cc27800-354b-11eb-85ff-5e002de103ba.png)
 
 
 # v0.18.0
