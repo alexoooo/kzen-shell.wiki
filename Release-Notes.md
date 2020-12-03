@@ -1,6 +1,21 @@
 # Next
 TBD
 
+# 0.19.0
+In this release, Reports are viable for use, with filtering and pivoting functionality for unlimited amounts of data.
+
+Project
+- Remove separate "Index" action, combine it with unified "Run"
+- Add save-as and download actions
+- Pipeline for reading in parallel with processing
+- CSV reading optimization with allocation-free parser
+- Sparse pivot table optimization with bloom filter
+
+Launcher
+- Bugfix AppBar scrolling with long project list
+
+Shell
+- Proxy support for large file downloads
 
 # 0.18.0
 Project
