@@ -1,4 +1,4 @@
-# v0.21.0
+# v0.21.0 - 2021-02-21
 
 ![image](https://user-images.githubusercontent.com/4985552/108628626-08cc7e80-742a-11eb-992b-8c058331dcc3.png)
 
