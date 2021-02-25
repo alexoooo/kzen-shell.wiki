@@ -1,6 +1,22 @@
 # Next
 TBD
 
+# 0.21.0 [2021-02-21] - File browser for Report input selection
+Report
+- File browser UI
+- Input file selection
+- Record field number parsing in pipeline
+- Text file support (in addition to CSV and TSV)
+- Calculated column expression improvements (more operator overloads)
+- Refactoring, performance optimizations, and bug fixes
+
+
+# 0.20.0 [2021-01-13] - Calculated columns and performance
+Report
+- Calculated columns using Kotlin as the expression language
+- Performance optimization with pipeline (up to 600 MB/s): read -> decode -> tokenize -> parse -> calculate columns -> filter -> summary / outpu
+
+
 # 0.19.0 - *Minimum viable product* Report usability and performance
 In this release, Reports are viable for use, with filtering and pivoting functionality for unlimited amounts of data.
 
