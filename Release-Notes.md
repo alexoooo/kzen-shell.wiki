@@ -14,10 +14,10 @@ Report
 # 0.20.0 [2021-01-13] - Calculated columns and performance
 Report
 - Calculated columns using Kotlin as the expression language
-- Performance optimization with pipeline (up to 600 MB/s): read -> decode -> tokenize -> parse -> calculate columns -> filter -> summary / outpu
+- Performance optimization with pipeline (up to 600 MB/s): read -> decode -> tokenize -> parse -> calculate columns -> filter -> summary / output
 
 
-# 0.19.0 [2020-12-02] - *Minimum viable product* Report usability and performance
+# 0.19.0 [2020-12-02] - /Minimum viable product/ Report usability and performance
 In this release, Reports are viable for use, with filtering and pivoting functionality for unlimited amounts of data.
 
 Project
