@@ -1,6 +1,42 @@
 # Next
 TBD
 
+# 0.23.0 - [2021-07-07] - Report input groups and flat file export
+Report
+- Input groups by regular expression
+- Output export
+  - file path pattern
+  - format: csv/tsv
+  - compression: none/gz/zip
+- Filter preview enable/disable
+
+Shell / Launcher
+- Specify JVM arguments that are passed to the process on a per-project basis
+- Reduce memory footprint by not holding downloaded files in memory
+- New slogan
+
+# 0.22.0 [2021-05-06] - External plugins for custom Report data types
+Plugin
+- Lookup and load external JAR file
+
+Report
+- Plugin-based Data Types and Formats
+- File browser UI improvements
+- Multi-stage processing pipeline
+- Handle processing errors
+
+Web
+- Improve performance by applying model changes in the browser and server in parallel
+- Defer JS loading for faster startup
+
+Project
+- Pre-configured code generation
+
+Backend
+- Kotlin 1.5 / Java 16 / Gradle 7 / Chrome 90
+- Consolidated cross-module dependency definitions
+
+
 # 0.21.0 [2021-02-21] - File browser for Report input selection
 Report
 - File browser UI
