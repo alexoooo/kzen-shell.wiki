@@ -1,3 +1,8 @@
+# v0.24.1 - 2021-11-20
+
+![image](https://user-images.githubusercontent.com/4985552/142746508-a91844fd-6de4-4683-8ccc-0292e352eb1a.png)
+
+
 # v0.21.0 - 2021-02-21
 
 ![image](https://user-images.githubusercontent.com/4985552/108628626-08cc7e80-742a-11eb-992b-8c058331dcc3.png)
